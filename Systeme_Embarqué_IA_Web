@@ -1,0 +1,21 @@
+Communication avec Windows Hello C#:
+
+************Controleur de Temps**********
+using System;
+using System.Runtime.InteropServices;
+using Windows.Security.Credentials.UI;
+
+public class HelloAuth
+{
+    [DllExport("CheckFingerprint", CallingConvention = CallingConvention.StdCall)]
+    public static bool CheckFingerprint()
+    {
+        var consent = UserConsentVerifier.CheckAvailabilityAsync().GetAwaiter().GetResult();
+        if (consent == UserConsentVerifierAvailability.Available)
+        {
+            var result = UserConsentVerifier.RequestVerificationAsync("Vérifie ton empreinte").GetAwaiter().GetResult();
+            return result == UserConsentVerificationResult.Verified;
+        }
+        return false;
+    }
+}
