@@ -1,0 +1,138 @@
+*{
+    margin: 0 auto;
+    padding: 0;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+body{
+    margin: 0;
+    padding: 0;
+    background-color: rgb(223, 219, 226);
+    /* background: url("../Images_site/Img_7.jpg"); */
+}
+
+header{
+    padding: 0px 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(196, 178, 212);
+    width: 100%;
+    top: 0;
+    box-shadow: 0 0 4px;
+    position: sticky;
+}
+
+header nav ul{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+    list-style: none;
+}
+
+header nav ul li a{
+    text-decoration: none;
+    padding: 1rem;
+    color: white;
+    font-weight: 500;
+}
+
+main div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 80px;
+    padding: 1rem;
+    /* background-color: rgb(115, 202, 202); */
+    width: 100%;
+    /* border-radius: 10px; */
+    top: 0;
+}
+
+.gauche p{
+    font-size: 2rem;
+    color: rgb(33, 84, 133);
+}
+
+main div p{
+    font-size: 2rem;
+    color: rgb(23, 69, 168);
+}
+
+main h2{
+    top: 0;
+    padding: 1rem;
+    margin-top: 30px;
+    font-size: 2rem;
+    color: blue;
+}
+
+form{
+    /* background-color: blueviolet; */
+    border-radius: 5px;
+    margin-top: 100px;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+}
+
+
+
+.bas div form input{
+    padding: 10px;
+    margin-left: 8rem;
+    width: 400px;
+    transition: 0.3s;
+    border-radius: 10px;
+    margin-top: 12px;
+}
+form input:hover{
+    background-color: blue;
+    border: 1px solid;
+    color: rgb(23, 23, 194);
+}
+
+.bas{
+    background-color: blueviolet;
+    width: 100%;
+}
+
+.bas div form button{
+    padding: 10px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    margin-left: 2rem;
+    transition: 0.3s;
+    cursor: pointer;
+    width: 7rem;
+}
+
+form button:hover{
+    border: 1px solid;
+    background-color: blue;
+}
+
+form h3{
+    font-size: 60px;
+}
+
+form textarea{
+    margin-top: 12px;
+    margin-left: 2rem;
+    border-radius: 1px;
+}
+
+.bas div p{
+    font-size: 2rem;
+    color: burlywood;
+}
+
+main span{
+    margin-left: 60rem;
+    font-size: 20px;
+}
+
+footer table{
+    margin-top: 10rem;
+}
